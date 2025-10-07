@@ -1,0 +1,18 @@
+.row-line
+  display: grid
+  grid-template-columns: 1.2fr 160px 1fr 1fr auto
+  gap: 12px
+  align-items: center
+  padding: 6px 0
+
+.actions
+  display: flex
+  align-items: center
+  justify-content: flex-end
+
+.full-line
+  grid-column: 1 / -1
+
+@media (max-width: 900px)
+  .row-line
+    grid-template-columns: 1fr
